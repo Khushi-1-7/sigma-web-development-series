@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MORE ON CSS SELECTORS</title>
+    <style>
+        /*.box:first-child{
+            background-color: red;
+        }*/
+        
+        /*.box::first-line{
+            color:yellow;
+          }*/
+          /*.boxes *{
+            color:blue;
+          }
+          [data-color="primary"]{
+            background-color:cyan;
+            margin-top:45px;
+          }*/
+          .box:nth-child(even){
+            background-color:rgb(98, 121, 121);
+          }
+          .boxes::before{
+            content:"mahira is good";
+            color:blue;
+          }
+          .boxes::after{
+            content:"i am a box";
+            color:blue;
+          }
+          ::selection{
+            background-color:rgb(8, 32, 155);
+            color:rgb(106, 106, 106);
+          }
+          .box::first -letter{
+            color:rgb(8, 32, 155);
+          }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">Hey i am a box Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe velit hic nulla suscipit est dicta quidem voluptatibus doloremque ad commodi blanditiis incidunt temporibus voluptatem libero quae excepturi qui, debitis deserunt recusandae quas? Labore dolorum accusamus maxime necessitatibus incidunt laborum cumque in ex provident, quia deserunt minima ducimus iusto magni sit veritatis dicta nulla blanditiis assumenda eius dolor quidem sed illum doloribus! Nesciunt beatae libero, vitae odit id sunt cum, in a magnam voluptatum officia rerum esse. Tempore modi nostrum enim doloribus, facilis, consequatur iure sunt corrupti quo rem necessitatibus quis quasi, reprehenderit nesciunt molestias accusantium voluptatem officiis similique? Natus architecto non nam placeat, maiores eum nemo vero obcaecati ipsam optio voluptas consectetur, voluptate quam iure iusto eos esse! Earum recusandae totam commodi doloribus aliquid libero nisi, harum odit vitae odio? Perspiciatis molestias, veritatis repudiandae laborum iusto, sequi dolores consectetur maxime labore obcaecati, quis quidem neque?</div>
+        <div class="box">Hey i am a box</div>
+        <div class="box">Hey i am a box</div>
+    </div>
+    
+</body>
+</html>

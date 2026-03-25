@@ -1,0 +1,76 @@
+<!--Multicolor navbar using global CSS variables-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multicolor </title>
+    <style>
+        :root{
+            --color1:blue;
+            --color2:green;
+            --color3:pink;
+            --color4:purple;
+            --color5:orange;
+            --xolor6:red;
+            --defpad:10px;
+        }
+        .nav{
+            background-color:black;
+            color:white;
+            padding:10px;
+            font-size:20px;
+        }
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .nav ul{
+            display:flex;
+            
+        }
+        .nav ul li{
+            list-style-type:none;
+            padding:var(--defpad);
+            
+        }
+        .nav ul li:first-child{
+            background-color:var(--color1);
+            
+        }
+        .nav ul li:nth-child(2){
+            background-color:var(--color2);
+            
+        }
+        .nav ul li:nth-child(3){
+            background-color:var(--color3);
+            
+        }
+        .nav ul li:nth-child(4){
+            background-color:var(--color4);
+            
+        }
+        .nav ul li:nth-child(5){
+            background-color:var(--color5);
+            
+        }
+        .nav ul li:nth-child(6){
+            background-color:var(--xolor6);
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Settings</li>
+            <li>Portfolio</li>
+            <li>Contacts</li>
+        </ul>
+    </div>
+</body>
+</html>

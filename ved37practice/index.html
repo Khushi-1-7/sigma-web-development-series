@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic website design</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav ul{
+            display:flex;
+            position:sticky;
+            padding:15px;
+            gap:30px;
+            background-color:rgb(80, 199, 178);
+            color:rgb(252, 252, 252);
+        }
+        .nav ul li{
+            list-style:none;
+            font-size: larger;
+            font-weight: bolder;
+        }
+
+        .box{
+            width:95vw;
+            height:60vh;
+            border:5px solid rgb(144, 255, 160);
+            padding:15px;
+            background-color: rgb(141, 255, 213);
+            margin:20px auto;
+            display:flex;
+            gap:20px;
+        }
+        .box1{
+            border:3px solid black;
+            background-color: aqua;
+            height:50vh;
+            width:45vw;
+            margin:20px;
+        }
+        .box2{
+            border:3px solid black;
+            background-color: aqua;
+            height:50vh;
+            width:45vw;
+            margin:20px;
+        }
+        .bbox{
+            width:30vw;
+            height:10vh;
+            border:3px solid rgb(235, 209, 209);
+            margin:10px auto;
+            background-color: rgb(141, 255, 213);
+            padding:10px;
+            border-radius:20px;
+            font-size: larger;
+        }
+        .footer{
+            height:10vh;
+            background-color:rgb(80, 199, 178);
+            display: flex;
+            justify-content: center;
+            padding:10px;
+            color:whitesmoke;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Portfolio</li>
+        </ul>
+    </div>
+    <div class="box">
+        <div class="box1">
+
+        </div>
+
+        <div class="box2"></div>
+    </div>
+    <div class="bbox">
+        Welcome to Sigma Webdevlopment course. This is a basic website design created using HTML and CSS. 
+    </div>
+    <div class="footer">
+        <p>Copyright &copy; 2024 Sigma Webdevlopment. All rights reserved.</p>
+    </div>
+</body>
+</html>

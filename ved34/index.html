@@ -1,0 +1,34 @@
+<!--float and clear-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>float and clear</title>
+    <style>
+        .cards{
+            border:2px solid black;
+            display:flow-root;
+        }
+        img{
+            float:left;
+            margin:10px;
+        }
+        .card{
+            border:2px solid rgb(223, 58, 58);
+        }
+        .card:nth-child(3){
+            background-color: aquamarine;
+            clear:left;
+        }
+    </style>
+</head>
+<body>
+    <div class="cards">
+        <img src="https://media.istockphoto.com/id/928827386/photo/fishing-by-the-lake-is-their-common-passion.jpg?s=2048x2048&w=is&k=20&c=tGZqN1pmHfwJEIJqUFWeOOAk1-cuFQwcx7pUQpMxGCc=" height=230 alt="Fishing by the lake">
+        <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, voluptatem! Laboriosam eaque sed veniam quaerat, repellat cum ipsum dolorem, est asperiores sunt culpa tempora? Quidem exercitationem, accusantium culpa iste alias iure qui animi repellendus.</div>
+        <div class="card">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione dolorem sequi culpa enim. Praesentium, exercitationem totam mollitia voluptate dolorem omnis saepe officia nulla fugiat quasi perspiciatis sequi et eum esse vero, expedita quae. Aliquam voluptas ratione recusandae accusantium vero illo, maiores optio. Totam, similique quis. Autem iusto temporibus tempora eaque incidunt animi id expedita nam voluptas, ipsa enim earum maiores eos quos a nisi beatae neque unde natus. Aliquid eligendi quam ullam nobis explicabo illo ut perspiciatis quo saepe officiis placeat voluptatibus ipsa quas, illum suscipit, autem, nesciunt earum voluptates. Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo est excepturi sit culpa sint fugiat neque voluptas optio labore possimus, repudiandae hic obcaecati? Deserunt officiis ab tempore, impedit cum possimus odit excepturi non corrupti debitis fugiat esse distinctio, facere dolor repellat quidem dicta repudiandae assumenda molestiae officia. Mollitia, blanditiis iure.</div>
+        <div class="card">card 3</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <style>
+        .container{
+            border:2px solid black;
+            display:grid;
+
+            /* FIXED */
+            grid-template-areas:
+                "nav nav nav"
+                "side article article"
+                "footer footer footer";
+
+        }
+
+        .item{
+            border:2px solid rgb(154, 131, 131);
+            padding:20px;
+            text-align:center;
+        }
+
+        .item-1{
+            grid-area:nav;
+            background-color:aquamarine;
+        }
+
+        .item-2{
+            grid-area:side;
+            background-color:bisque;
+        }
+
+        .item-3{
+            grid-area:article;
+            background-color:burlywood;
+        }
+
+        .item-4{
+            grid-area:footer;
+            background-color:cadetblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item item-1">Nav</div>
+        <div class="item item-2">Sidebar</div>
+        <div class="item item-3">Article</div>
+        <div class="item item-4">Footer</div>
+    </div>
+</body>
+</html>

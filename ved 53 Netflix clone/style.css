@@ -1,0 +1,210 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+    background-color: black;
+}
+.main {
+  background-image: url("assets/images/bg.jpg");
+  background-position: center center;
+  background-size: max(1200px, 100vw);
+  background-repeat: no-repeat;
+  height: 70vh;
+  position: relative;
+}
+.main .box {
+  height: 70vh;
+  width: 100%;
+  opacity: 0.69;
+  background-color: black;
+  position: absolute;
+  top: 0px;
+  z-index: 1;
+}
+nav {
+  max-width: 60vw;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 62px;
+  padding:16px 0;
+}
+
+nav img {
+  color: red;
+  width: 114px;
+  position: relative;
+  z-index: 10;
+}
+
+nav button {
+  position: relative;
+  z-index: 10;
+}
+.hero {
+  font-family: "Martel Sans", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  height: calc(100%-62px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  position: relative;
+  z-index: 5;
+  gap:23px;
+  padding:30px;
+  margin-top:70px;
+}
+.hero> :first-child{
+    font-weight: bolder;
+    font-size:48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2){
+    font-weight: 400;
+    font-size:24px;
+    text-align: center;
+}
+
+.hero> :nth-child(3){
+    font-weight: 400;
+    font-size:20px;
+    text-align: center;
+}
+.separation{
+    height:7px;
+    background-color: rgb(41, 41, 41);
+    width:100%;
+}
+.btn{
+    padding:3px 8px;
+    font-weight:400;
+    background-color: rgba(248, 243, 243, 0.064);
+    color:rgb(255, 255, 255);
+    border:1px solid white;
+    border-radius:4px;
+    cursor:pointer;
+}
+.btn-red{
+     background-color: red;
+     color:white;
+     font-size:20px;
+     padding:5px 24px;
+     border-radius:4px;
+     border:none;
+}
+
+.btn-red-sm{
+     background-color: red;
+     color:white;
+}
+
+.main input{
+    font-size:15px;
+     padding:7px 101px 8px 14px;
+     border-radius:4px;
+     background-color: rgba(23,23,23,0.7);
+     font-weight:900;
+     border:1px solid rgba(246,238,238,0.5);
+     color:white;
+}
+
+.hero-buttons{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:16px;
+}
+
+.first{
+    font-family: "Martel Sans", sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    color:white;
+    max-width:70vw;
+    margin:auto;
+}
+
+.secimg{
+    position: relative;
+    width: 30vw;
+}
+
+.secimg img{
+    width:100%;
+    position: relative;
+    z-index: 10;
+}
+
+.secimg video{
+    position: absolute;
+    top: 20%;
+    left: 13%;
+    width: 73%;
+}
+
+section.first > div{
+    display: flex;
+    flex-direction: column;
+}
+.faqbox{
+    transition:all 1s ease-out;
+    font-size:24px;
+    display:flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 20px;
+    margin: 10px auto;
+    max-width: 40vw;
+    cursor:pointer;
+}
+    
+
+.faq{
+    background-color: black;
+    color:white;
+    padding: 34px;
+}
+.faq h2{
+    text-align:center;
+    font-size: 48px;
+}
+.faqbox:hover{
+    background-color: #7c73739a;
+}
+
+footer{
+    color:white;
+    max-width:60vw;
+    margin:auto;
+    padding:14px;
+}
+
+footer .ques{
+    padding:34px 0;
+}
+.footer a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+}
+.footer{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color:white;
+    margin:auto;
+}
+.footer-item{
+    display:flex;
+    flex-direction: column;
+    gap:23px;
+}
